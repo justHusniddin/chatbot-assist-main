@@ -12,11 +12,11 @@ logger = logging.getLogger(__name__)
 class GroqManager:
     def __init__(self, api_key: str = None):
         """Groq API boshqaruvchisi"""
-        self.api_key = api_key or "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"
+        self.api_key = api_key or "Your_api_key"
         if not self.api_key:
             raise ValueError("GROQ_API_KEY environment variable yoki api_key parametri talab qilinadi")
         
-        self.client = Groq(api_key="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")
+        self.client = Groq(api_key="Your_api_key")
         self.model = "llama-3.3-70b-versatile" 
         
     def generate_response(self, query: str, context_documents: List[str] = None, 
