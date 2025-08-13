@@ -9,7 +9,6 @@ import logging
 from sentence_transformers import SentenceTransformer
 import uuid
 
-# Telemetry muammosini hal qilish uchun
 os.environ['ANONYMIZED_TELEMETRY'] = 'False'
 
 logger = logging.getLogger(__name__)
@@ -19,7 +18,6 @@ class ChromaManager:
     def __init__(self, persist_directory: str = None):
         """ChromaDB boshqaruvchisi"""
         if persist_directory is None:
-            # Default path - loyiha root papkasidagi chroma_db
             import os
             current_dir = os.path.dirname(os.path.abspath(__file__))
             project_root = os.path.dirname(os.path.dirname(current_dir))
